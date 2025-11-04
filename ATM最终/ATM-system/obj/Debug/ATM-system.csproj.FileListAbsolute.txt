@@ -1,0 +1,14 @@
+D:\C语言1\ATM最终\ATM-system\bin\Debug\ATM-system.exe.config
+D:\C语言1\ATM最终\ATM-system\bin\Debug\ATM-system.exe
+D:\C语言1\ATM最终\ATM-system\bin\Debug\ATM-system.pdb
+D:\C语言1\ATM最终\ATM-system\bin\Debug\Newtonsoft.Json.dll
+D:\C语言1\ATM最终\ATM-system\bin\Debug\Newtonsoft.Json.xml
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM-system.csproj.AssemblyReference.cache
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM_system.Properties.Resources.resources
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM-system.csproj.GenerateResource.cache
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM-system.csproj.CoreCompileInputs.cache
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM-system.csproj.Up2Date
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM-system.exe
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATM-system.pdb
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATMSimulation.Forms.AdminLoginForm.resources
+D:\C语言1\ATM最终\ATM-system\obj\Debug\ATMSimulation.Forms.CloseAccountForm.resources
